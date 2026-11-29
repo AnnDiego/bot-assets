@@ -73,3 +73,18 @@ The `post_url` column is handy if you want to look at the item on Imagine again 
 | `uses_reference` | `yes` if the prompt cites another image (`@Image…` or a similar reference) |
 | `pair_hint` | Suggested grouping so you can compare related versions |
 | `notes` | Dimensions, missing prompts, parent/source traces, and other caveats |
+
+## Cleaning up: deleting what you don't want (tested 2026-11-28)
+
+Grok Imagine has no "untagged" filter, and the All view groups items by project (each tile is one Imagine conversation), so "All minus Saved" can't be computed reliably. The safe way to clean up is a **Delete** tag:
+
+1. Create a tag named **Delete**.
+2. Add to it only the items you definitely don't want. Tip: use the Flat view so you see every item, not just each project's cover.
+3. Open the Delete tab, Select all, then Delete. Grok asks "Delete N items? This cannot be undone." Deleted items are gone for good.
+
+What we learned from testing:
+- **Deletes are per item, never per project.** Deleting one item from a project leaves its siblings and the project tile in place.
+- **Tagging a project tile tags only its cover item.** Tagging the Grouped tile for a 4-item project tagged just the one item shown on the tile, and deleting it removed only that item. To clear a whole project, tag every item in it, which is easiest in Flat view.
+- When every item in a project is deleted, its tile disappears from All.
+- Deleting items in the Delete tag never touched anything in Saved.
+- Export first, then delete. A deleted item's page returns "Asset not found".
