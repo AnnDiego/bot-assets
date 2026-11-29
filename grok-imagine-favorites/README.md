@@ -76,7 +76,7 @@ The `post_url` column is handy if you want to look at the item on Imagine again 
 | `pair_hint` | Suggested grouping so you can compare related versions |
 | `notes` | Dimensions, missing prompts, parent/source traces, and other caveats |
 
-## Cleaning up: deleting what you don't want (tested 2026-11-28)
+## Optional: delete what you don't want (tested 2026-11-28)
 
 Grok Imagine has no "untagged" filter, and the All view groups items by project (each tile is one Imagine conversation), so "All minus Saved" can't be computed reliably. The safe way to clean up is a **Delete** tag:
 
