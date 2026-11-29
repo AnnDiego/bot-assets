@@ -24,7 +24,7 @@ For each liked item, the export saves:
 
 - The full-resolution image or video
 - The prompt, when one is shown
-- A link to the Imagine post
+- A link to the Imagine post (these will remain active until/unless the image/video is actually deleted)
 - A best-guess flag for whether the prompt is an edit
 - A flag for prompts that reference another image
 - Pair hints for items that look like versions of the same idea
