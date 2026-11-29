@@ -37,6 +37,8 @@ Items are deduped by post id, so it is safe to leave already-saved items hearted
 
 **Tip: keep a backup in Grok with a "Saved" tag.** Instead of deleting a batch after it's exported, create a tag (for example, "Saved"). On the Liked page, select all and choose **Add to Tag → Saved**, then check that everything shows up under Saved. Back on Liked, select all again and choose **Remove from Tag**, which removes the items from the view you're in. Liked is now clear for the next batch, and the exported items still live in Grok under Saved. Don't delete them: deleting removes them from Grok for good, and your only copy is the export.
 
+**Tip: keep two tabs open.** Moved items still show up under All, so open one tab on the All view and another on your Saved tag. Then you can check back and forth to see what's already saved while you heart the next batch. Re-hearting something that's already saved is fine: the export skips anything already in the CSV.
+
 In testing, two full Liked-page batches were 54 items each, and clearing the page afterward showed no hidden backlog. Your counts may differ.
 
 ## Limits to know about
