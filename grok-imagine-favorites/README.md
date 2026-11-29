@@ -1,0 +1,73 @@
+# Save your Grok Imagine favorites
+
+A short guide for curating and exporting the images and videos you have hearted on Grok Imagine, along with their prompts, so you can keep them and re-feed them later.
+
+The Grok Imagine app tab is already gone, and the web menu may disappear too. If you care about a piece, save it while you can still open it.
+
+## Curate, then export
+
+Work in batches. You do not have to finish everything in one pass.
+
+1. On [grok.com/imagine](https://grok.com/imagine), heart the items you want to keep.
+2. When a batch feels complete, run the export from your Liked page: [grok.com/imagine/saved/liked](https://grok.com/imagine/saved/liked).
+3. Repeat whenever you have another set ready.
+
+**Edits only show their latest edit prompt** (for example, “brighten this” or “add a leaf”), not the original full prompt. If you want the fuller starting prompt, heart the original or parent of an edit as well as the version you like.
+
+You do not need to heart work you already made through the image API and saved in your own project folders. Heart those only if you also want this export to capture their prompts.
+
+## What the export captures
+
+For each liked item, the export saves:
+
+- The full-resolution image or video
+- The prompt, when one is shown
+- A link to the Imagine post
+- A best-guess flag for whether the prompt is an edit
+- A flag for prompts that reference another image
+- Pair hints for items that look like versions of the same idea
+
+Files are named `N_grok-image-<id>.jpg` (or `.png`) and `N_grok-video-<id>.mp4`, with `N` matching the `index` column in the CSV. Everything lands in one folder, next to a single master spreadsheet: `grok_imagine_favorites.csv`.
+
+## Batching
+
+There is one master CSV, not a new file per run. A `batch_date` column marks which export a row came from. Numbering continues across batches (batch 2 picks up where batch 1 left off).
+
+Items are deduped by post id, so it is safe to leave already-saved items hearted, or to unheart them after they are exported. Whichever you prefer. If you want a clean Liked page, you can select-all and unheart after each batch.
+
+**Tip: keep a backup in Grok with a "Saved" tag.** Instead of deleting a batch after it's exported, create a tag (for example, "Saved"). On the Liked page, select all and choose **Add to Tag → Saved**, then check that everything shows up under Saved. Back on Liked, select all again and choose **Remove from Tag**, which removes the items from the view you're in. Liked is now clear for the next batch, and the exported items still live in Grok under Saved. Don't delete them: deleting removes them from Grok for good, and your only copy is the export.
+
+In testing, two full Liked-page batches were 54 items each, and clearing the page afterward showed no hidden backlog. Your counts may differ.
+
+## Limits to know about
+
+- **Some items have no prompt.** That is common for photos you uploaded yourself, and for images built only from reference pictures with nothing typed in the prompt box. The CSV leaves `prompt` blank and notes this.
+- **`@Image` references point at uploads**, not at a reusable public file. To recreate one of those, you will need the referenced image as well as the prompt.
+- **Video prompts may be JSON** (shot, motion, lighting, and so on) rather than a short sentence. They can also get truncated, so check `notes` if a video prompt looks cut off.
+
+## Pairing versions later
+
+After the export, use the `pair_hint` column to group related items—same-prompt sets, a still and its video, or an original next to an edit. The flags are a starting point. Open the files side by side when you want to choose a v1 or v2, or to reconnect an edit with its parent.
+
+## Re-feed a prompt into Grok
+
+**On the web:** open [grok.com/imagine](https://grok.com/imagine), paste the prompt, and generate. If `edit_flag` is `yes`, or `uses_reference` is `yes`, attach the original or referenced image too; the prompt alone is usually not enough.
+
+**With the image API:** use the prompt as the generation input. Treat `edit_flag=yes` rows as image-edit requests (they need a source image). Treat `edit_flag=no` rows as fresh generations. If `uses_reference` is `yes`, include the referenced image with the request.
+
+The `post_url` column is handy if you want to look at the item on Imagine again while it is still there.
+
+## CSV columns
+
+| Column | What it is |
+| --- | --- |
+| `index` | Stable number, also used in the filename |
+| `batch_date` | Which export run added the row |
+| `filename` | The saved image or video in this folder |
+| `media_type` | `image` or `video` |
+| `prompt` | The prompt text, or blank if none was shown |
+| `post_url` | Link to the Imagine post |
+| `edit_flag` | `yes`, `no`, or `unsure` — a guess at whether this is an edit |
+| `uses_reference` | `yes` if the prompt cites another image (`@Image…` or a similar reference) |
+| `pair_hint` | Suggested grouping so you can compare related versions |
+| `notes` | Dimensions, missing prompts, parent/source traces, and other caveats |
