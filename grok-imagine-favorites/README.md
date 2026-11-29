@@ -11,7 +11,7 @@ The Grok Imagine app tab is already gone, and the web menu may disappear too. If
 Work in batches. You do not have to finish everything in one pass.
 
 1. On [grok.com/imagine](https://grok.com/imagine), heart the items you want to keep.
-2. When a batch feels complete, run the export from your Liked page: [grok.com/imagine/saved/liked](https://grok.com/imagine/saved/liked).
+2. When a batch feels complete, check it on your Liked page ([grok.com/imagine/saved/liked](https://grok.com/imagine/saved/liked)), then ask your bot to export the batch. Grok's own multi-select Download saves only the files. The bot export also captures each prompt and adds it to your CSV.
 3. Repeat whenever you have another set ready.
 
 **Edits only show their latest edit prompt** (for example, “brighten this” or “add a leaf”), not the original full prompt. If you want the fuller starting prompt, heart the original or parent of an edit as well as the version you like.
