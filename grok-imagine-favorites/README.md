@@ -4,6 +4,8 @@ A short guide for curating and exporting the images and videos you have hearted 
 
 The Grok Imagine app tab is already gone, and the web menu may disappear too. If you care about a piece, save it while you can still open it.
 
+> **Tip: work in Flat view from the start.** In the All tab, open View and choose Flat. Grouped view shows one tile per project, and hearting, tagging or deleting that tile only affects its cover item. In Flat view every image and video gets its own tile, so each action applies to exactly what you see.
+
 ## Curate, then export
 
 Work in batches. You do not have to finish everything in one pass.
