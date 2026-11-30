@@ -7,5 +7,8 @@ Installed bots download what they need from here. Parents using a Punchy (or oth
 ## Layout
 
 - `punchy/` — blank photoreal punchcard scenes + `render_card.py` for Punchy v1
+- `santa/` — default Santa avatar
+- `elf/` — default Elf avatar
+- `joey/` — default Joey market-basket avatar
 
 More bots can add their own folders later.
