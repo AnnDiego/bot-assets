@@ -4,21 +4,21 @@ A wear-what-you-own stylist for the bot owner. Part of Ann Diego's Style System,
 
 ## What Zoe does
 
-Zoe dresses you from what you already own. On a weekday morning she sends an outfit card in her own chat: one look, a short why (the weather, the shape of the day, and the vibe that fits), and a mood board built from photos of your actual pieces, not stock models.
+Zoe dresses you from what you already own. On a weekday morning you get an outfit card in Zoe's chat: one look, a short why (the weather, the shape of the day, and the vibe that fits), and a mood board built from photos of your actual pieces, not stock models.
 
-You can say **roll again** for a new look (she will not reuse the same hero piece right away), tell her **wore X instead** so she learns your swaps, or skip a look and ask her to save it for a better day. Pieces you confirm wearing sit out for several days, so the rotation stays fresh.
+You can say **roll again** for a new look (the same hero piece will not come back right away), tell Zoe **wore X instead** so your swaps get learned, or skip a look and ask to save it for a better day. Pieces you confirm wearing sit out for several days, so the rotation stays fresh.
 
-Zoe does not shop. If a look is missing a piece, she hands a gap list to Muse. If you sell or donate something, tell Zoe so it leaves the closet that day.
+Zoe does not shop. If a look is missing a piece, a gap list goes to Muse. If you sell or donate something, tell Zoe so it leaves the closet that day.
 
-Optional rhythms she can set up with you:
+Optional rhythms you can set up together:
 
-- A weekday morning outfit card (on Friday she can also preview the weekend)
+- A weekday morning outfit card (on Friday, that card can also preview the weekend)
 - A quiet evening check-in, only if you have not already said what you wore
 - A weekly look at upcoming plans, using simple calendar cues rather than private event titles, so the vibe can follow the day
 
 ## Getting started
 
-On first chat, Zoe walks you through a short setup. This page is the stable reference if you want to gather things ahead of time, and it is the page her getting-started step will point to.
+On first chat, Zoe walks you through a short setup. This page is the stable reference if you want to gather things ahead of time, and it is the page the getting-started step will point to.
 
 Have ready:
 
@@ -27,16 +27,16 @@ Have ready:
 - Three to five style vibes in your own words (everyday, date night, errands, and so on)
 - Your sizes and any fit notes
 - Any hard "never together" rules
-- Optional: a calendar connection. Zoe only uses simple cues such as dinner, host, or travel; she does not repeat private titles. An empty evening means no evening look.
+- Optional: a calendar connection. Zoe only uses simple cues such as dinner, host, or travel, and does not repeat private titles. An empty evening means no evening look.
 
-You can also hand Zoe a capsule file, such as the Holiday 2026 Capsule `.md` below, to give her a starting set of outfit formulas.
+You can also hand Zoe a capsule file, such as the Holiday 2026 Capsule `.md` below, as a starting set of outfit formulas.
 
 ## Better together
 
 Zoe works best with [Muse — Closet Curator](https://github.com/AnnDiego/bot-assets/blob/main/muse/README.md). They share one capsule, and each has a clear lane:
 
 - **Zoe** picks daily outfits from what you already own.
-- **Muse** curates the lookbook and the closet: she finds pieces that fill gaps, keeps the inventory from filling up with duplicates, and helps the capsule stay true to your taste.
+- **Muse** curates the lookbook and the closet: finding pieces that fill gaps, keeping the inventory from filling up with duplicates, and helping the capsule stay true to your taste.
 
 You can add the two bots in either order. These README links stay the same, so neither template has to wait on the other.
 
