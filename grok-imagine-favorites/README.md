@@ -2,7 +2,7 @@
 
 A short guide for curating and backing up the images and videos you have hearted on Grok Imagine.
 
-**The point: every image keeps its prompt.** Saving images by hand gives you a pile of files with no idea how you made them. This export keeps each image or video tied to its own prompt, its Imagine post link and an edit flag, in a single CSV and right next to the file wherever it lands: as the title and caption in Apple Photos, or alongside the files in Google Drive. So you can find a piece by what you typed, and re-make or remix it later.
+**The point: every image keeps its prompt.** Saving images by hand gives you a pile of files with no idea how you made them. This export keeps each image or video tied to its own prompt, its Imagine post link and an edit flag, in a single CSV and right next to the file wherever it lands: alongside the files in Google Drive or your folder, and as the title and caption in Apple Photos if you add the optional album. So you can find a piece by what you typed, and re-make or remix it later.
 
 > **Tip: work in Flat view from the start.** In the All tab, open View and choose Flat. Grouped view shows one tile per project, and hearting, tagging or deleting that tile only affects its cover item. In Flat view every image and video gets its own tile, so each action applies to exactly what you see. For multi-selecting, also filter to just Videos or just Images and switch to Compact. Every tile is then the same size in even rows, which makes selecting much easier.
 
@@ -33,11 +33,14 @@ Files are named `N_grok-image-<id>.jpg` (or `.png`) and `N_grok-video-<id>.mp4`,
 
 ## Where your favorites go
 
-Your bot downloads everything on its own computer, then delivers each batch the way you picked at setup. The CSV always comes along, so no image arrives without its prompt.
+Your bot downloads everything on its own computer, then saves each batch to the main storage you picked at setup. The CSV always comes along, so no image arrives without its prompt.
+
+**Main storage (pick one).** This is the flat home for every file plus the master CSV.
 
 - **Google Drive folder (the default).** The bot uploads the files and the CSV to a folder such as "Grok Imagine Favorites" through its Google Drive connector. This works even if you only use X and Grok on your phone: open the folder in the Drive app, and save any image to your camera roll in a couple of taps.
-- **Apple Photos album (Mac option).** If your bot can reach your Mac, it creates an album (for example "Grok Imagine Favorites") and imports each batch straight into it. Each item's title is its CSV filename and its caption is its prompt, so the prompt shows in Get Info (the info pane) and you can search Photos for words from it. The first run brings up a macOS prompt asking to let it control Photos; click OK once. With iCloud Photos on, the album syncs to your iPhone.
 - **Plain folder or zip.** The files plus the CSV, to keep wherever you like.
+
+**Optional extra: Apple Photos album (Mac).** If your bot can reach your Mac, it can also import each batch into an album (for example "Grok Imagine Favorites"), on top of your main storage and kept separate from it. Each item's title is its CSV filename and its caption is its prompt, so the prompt shows in Get Info (the info pane) and you can search Photos for words from it. The first run brings up a macOS prompt asking to let it control Photos; click OK once. With iCloud Photos on, the album syncs to your iPhone.
 
 **One-time sign-in.** To reach your Liked page, your bot signs in to grok.com once in its own browser. You do this through a screen handoff, which works from your phone too. Your password goes into the sign-in page, not the chat.
 
