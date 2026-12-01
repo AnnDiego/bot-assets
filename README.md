@@ -10,5 +10,6 @@ Installed bots download what they need from here. Parents using a Punchy (or oth
 - `santa/` — default Santa avatar
 - `elf/` — default Elf avatar
 - `joey/` — default Joey market-basket avatar; see [joey/README.md](joey/README.md) for what Joey does and how to set up
+- `aurora/` — default Aurora avatar and a short guide for curating and backing up Grok Imagine favorites; see [aurora/README.md](aurora/README.md)
 
 More bots can add their own folders later.
