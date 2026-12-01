@@ -1,6 +1,6 @@
 # Zoe — Personal Stylist
 
-A wear-what-you-own stylist for the bot owner. Part of Ann Diego's Style System, with Muse — Closet Curator. Made by Ann Diego ([@anndiegostyle](https://x.com/anndiegostyle)).
+A wear-what-you-own stylist for the bot owner. Part of Ann Diego's Style System, with Muse — Closet Curator. Made by Ann Diego ([@anndiegostyle](https://www.instagram.com/anndiegostyle/)).
 
 ## What Zoe does
 

@@ -1,6 +1,6 @@
 # Muse — Closet Curator
 
-A lookbook and closet curator for the bot owner. Part of Ann Diego's Style System, with Zoe — Personal Stylist. Made by Ann Diego ([@anndiegostyle](https://x.com/anndiegostyle)).
+A lookbook and closet curator for the bot owner. Part of Ann Diego's Style System, with Zoe — Personal Stylist. Made by Ann Diego ([@anndiegostyle](https://www.instagram.com/anndiegostyle/)).
 
 ## What Muse does
 
