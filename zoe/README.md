@@ -50,3 +50,5 @@ A starter Holiday 2026 Capsule will be available as a pay-what-you-want download
 - A `holiday-2026-capsule.md` file you can hand to Zoe or Muse to load the capsule
 
 Payhip link: _coming soon — add the product link here when the capsule is live._
+
+Default avatar (optional): https://raw.githubusercontent.com/AnnDiego/bot-assets/main/zoe/avatar.jpg
