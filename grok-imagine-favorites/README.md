@@ -1,8 +1,8 @@
 # Save your Grok Imagine favorites
 
-A short guide for curating and exporting the images and videos you have hearted on Grok Imagine, along with their prompts, so you can keep them and re-feed them later.
+A short guide for curating and backing up the images and videos you have hearted on Grok Imagine.
 
-The Grok Imagine app tab is already gone, and the web menu may disappear too. If you care about a piece, save it while you can still open it.
+**The point: every image keeps its prompt.** Saving images by hand gives you a pile of files with no idea how you made them. This export keeps each image or video tied to its own prompt, its Imagine post link and an edit flag, in a single CSV and right next to the file wherever it lands: as the title and caption in Apple Photos, or alongside the files in Google Drive. So you can find a piece by what you typed, and re-make or remix it later.
 
 > **Tip: work in Flat view from the start.** In the All tab, open View and choose Flat. Grouped view shows one tile per project, and hearting, tagging or deleting that tile only affects its cover item. In Flat view every image and video gets its own tile, so each action applies to exactly what you see. For multi-selecting, also filter to just Videos or just Images and switch to Compact. Every tile is then the same size in even rows, which makes selecting much easier.
 
@@ -24,12 +24,22 @@ For each liked item, the export saves:
 
 - The full-resolution image or video
 - The prompt, when one is shown
-- A link to the Imagine post (these will remain active until/unless the image/video is actually deleted)
+- A link to the Imagine post (it keeps working unless you delete the item in Grok)
 - A best-guess flag for whether the prompt is an edit
 - A flag for prompts that reference another image
 - Pair hints for items that look like versions of the same idea
 
 Files are named `N_grok-image-<id>.jpg` (or `.png`) and `N_grok-video-<id>.mp4`, with `N` matching the `index` column in the CSV. Everything lands in one folder, next to a single master spreadsheet: `grok_imagine_favorites.csv`.
+
+## Where your favorites go
+
+Your bot downloads everything on its own computer, then delivers each batch the way you picked at setup. The CSV always comes along, so no image arrives without its prompt.
+
+- **Google Drive folder (the default).** The bot uploads the files and the CSV to a folder such as "Grok Imagine Favorites" through its Google Drive connector. This works even if you only use X and Grok on your phone: open the folder in the Drive app, and save any image to your camera roll in a couple of taps.
+- **Apple Photos album (Mac option).** If your bot can reach your Mac, it creates an album (for example "Grok Imagine Favorites") and imports each batch straight into it. Each item's title is its CSV filename and its caption is its prompt, so the prompt shows in Get Info (the info pane) and you can search Photos for words from it. The first run brings up a macOS prompt asking to let it control Photos; click OK once. With iCloud Photos on, the album syncs to your iPhone.
+- **Plain folder or zip.** The files plus the CSV, to keep wherever you like.
+
+**One-time sign-in.** To reach your Liked page, your bot signs in to grok.com once in its own browser. You do this through a screen handoff, which works from your phone too. Your password goes into the sign-in page, not the chat.
 
 ## Batching
 
@@ -59,7 +69,7 @@ After the export, use the `pair_hint` column to group related items—same-promp
 
 **With the image API:** use the prompt as the generation input. Treat `edit_flag=yes` rows as image-edit requests (they need a source image). Treat `edit_flag=no` rows as fresh generations. If `uses_reference` is `yes`, include the referenced image with the request.
 
-The `post_url` column is handy if you want to look at the item on Imagine again while it is still there.
+The `post_url` column is handy if you want to look at the item on Imagine again.
 
 ## CSV columns
 
