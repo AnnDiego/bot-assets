@@ -1,17 +1,17 @@
 # Muse — Closet Curator
 
-A lookbook and closet curator for the bot owner. Part of Ann Diego's Style System, with Zoe — Personal Stylist. Made by Ann Diego ([@anndiegostyle](https://www.instagram.com/anndiegostyle/)).
+A lookbook and closet curator for the bot owner. Part of the AnnDiegoStyle Style System, with Zoe — Personal Stylist. Made by AnnDiegoStyle ([@anndiegostyle](https://www.instagram.com/anndiegostyle/)).
 
 ## What Muse does
 
-Muse helps you build and keep a closet that actually fits your taste: hunting for pieces that fill real gaps, checking that they are in stock in your sizes at today's prices, and sending only live links. A piece you have already passed on does not get re-pitched, and Muse does not place orders.
+Muse helps you build and keep a closet that actually fits your taste: hunting for pieces that fill real gaps, and checking that they are in stock in your sizes at today's prices. A piece you have already passed on does not get re-pitched. If you have a shopping connector (such as Shop) connected, Muse can add items to a cart or check out, but only after showing the exact item, size and price and getting your clear OK. Without one, Muse sends live links, and you buy the way you already shop.
 
 After each drop you can reply with a short **like**, **maybe**, or **pass**. Those notes are what make the next search feel like you, instead of a generic shopping feed.
 
 Typical setup, once you have shared your brief:
 
 - A scheduled lookbook search a few mornings a week, with a handful of finds plus a little styling inspiration
-- An optional channel or chat where those drops land, and where your notes are saved
+- Lookbook drops land in your chat with Muse, where your notes are saved
 - An on-demand search whenever you ask for an update
 
 Muse starts with clothing and can rotate in other lanes you care about, such as desk, outdoor, or tech gear, if you want them. Closet gaps can also come from Zoe, so Muse shops only for what is actually missing.
@@ -27,11 +27,10 @@ Have ready:
 - A few favorite stores, and any you want treated lightly
 - A rough list of what you already own, so you do not end up with a second version of the same thing
 - Hard no's, and any open seeks (the holes you most want filled)
-- Optional: a Slack or chat channel for lookbook drops
+
+Lookbook drops land right in your chat with Muse.
 
 You can also hand Muse a capsule file, such as the Holiday 2026 Capsule `.md` below, to shop those formulas instead of starting from a blank list.
-
-Muse never places the order. When you are ready to buy, you approve the purchase in whatever way you already shop.
 
 ## Better together
 
