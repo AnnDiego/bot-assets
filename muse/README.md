@@ -41,7 +41,7 @@ Muse works best with [Zoe — Personal Stylist](https://github.com/AnnDiego/bot-
 
 You can add the two bots in either order. These README links stay the same, so neither template has to wait on the other.
 
-Zoe on the Grok Bot Directory: _coming soon — add the link here after Zoe is published._
+Zoe on the Grok Bot Directory: [Zoe — Personal Stylist](https://grok-bot.directory/bots/zoe-personal-stylist).
 
 ## Holiday 2026 Capsule
 

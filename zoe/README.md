@@ -40,7 +40,7 @@ Zoe works best with [Muse — Closet Curator](https://github.com/AnnDiego/bot-as
 
 You can add the two bots in either order. These README links stay the same, so neither template has to wait on the other.
 
-Muse on the Grok Bot Directory: _coming soon — add the link here after Muse is published._
+Muse on the Grok Bot Directory: [Muse — Closet Curator](https://grok-bot.directory/bots/muse-closet-curator).
 
 ## Holiday 2026 Capsule
 
